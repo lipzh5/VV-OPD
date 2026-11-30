@@ -17,12 +17,12 @@ Yang Zhang<sup>5</sup><br>
 <sup>5</sup>University of North Texas</sub>
 </p>
 
-<!-- Replace the arXiv badge with a linked badge when the paper is public. -->
+
 <p>
-<a href="https://lipzh5.github.io/VV-OPD/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-268b92?style=flat-square"></a>
-<img alt="arXiv: Coming soon" src="https://img.shields.io/badge/arXiv-Coming%20soon-999999?style=flat-square&amp;logo=arxiv">
-<a href="https://huggingface.co/datasets/Peizhen/VV-OPD-Geo3K"><img alt="Dataset: Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-687F8B?style=flat-square&amp;logo=huggingface"></a>
-<a href="#citation"><img alt="Cite: BibTeX" src="https://img.shields.io/badge/Cite-BibTeX-34566b?style=flat-square"></a>
+<a href="https://lipzh5.github.io/VV-OPD/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-56858A?style=flat-square"></a>
+<a href="https://arxiv.org/abs/2611.35321"><img alt="arXiv: 2611.35321" src="https://img.shields.io/badge/arXiv-2611.35321-986A6A?style=flat-square&amp;logo=arxiv"></a>
+<a href="https://huggingface.co/datasets/Peizhen/VV-OPD-Geo3K"><img alt="Dataset: Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-788C99?style=flat-square&amp;logo=huggingface"></a>
+<a href="#citation"><img alt="Cite: BibTeX" src="https://img.shields.io/badge/Cite-BibTeX-657888?style=flat-square"></a>
 </p>
 
 <p><em>Distilling the teacher's knowledge without inheriting its visual reasoning errors.</em></p>
@@ -236,13 +236,12 @@ Compatible runs can resume from full training checkpoints. Use a new experiment 
 
 If you find VV-OPD useful in your research, please cite our work.
 
-<!-- Replace with the official arXiv BibTeX entry after publication. -->
 ```bibtex
-@misc{li2026vvopd,
-  title  = {Verifying Visual Claims Step by Step for On-Policy Distillation},
-  author = {Li, Peizhen and Cao, Zehong and Li, Yugu and Qiao, Jianglin and
-            Hu, Siyi and Wu, Xiao-Ming and Zhang, Yang},
-  year   = {2026}
+@article{li2026verifying,
+  title={Verifying Visual Claims Step by Step for On-Policy Distillation},
+  author={Li, Peizhen and Cao, Zehong and Li, Yugu and Qiao, Jianglin and Hu, Siyi and Wu, Xiao-Ming and Zhang, Yang},
+  journal={arXiv preprint arXiv:2611.35321},
+  year={2026}
 }
 ```
 

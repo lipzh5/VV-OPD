@@ -14,8 +14,8 @@
     /*
       VV-OPD PROJECT PAGE — ORIGINAL, SELF-CONTAINED TEMPLATE
       -------------------------------------------------------
-      Edit title/authors in HERO, replace placeholders marked TODO,
-      and add local images in assets/ when ready. No build step needed.
+      Edit title/authors in HERO and keep figures in static/images/.
+      No build step needed.
       Design direction: restrained academic project page for LLM post-training.
     */
     :root {
@@ -390,17 +390,31 @@
 <span><sup>5</sup>University of North Texas</span>
 </div>
 <div class="actions">
-<!-- TODO: Replace this disabled button with the actual arXiv / PDF URL once public. -->
-<span aria-label="Paper link coming soon" class="action disabled" title="Add the public PDF link when available">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v6h5"></path><path d="M10 13h6M10 17h6"></path></svg>
-            Paper <span class="soon">SOON</span>
-</span>
+<a class="action"
+   href="https://arxiv.org/pdf/2611.35321"
+   target="_blank"
+   rel="noopener noreferrer">
+  <svg aria-hidden="true" fill="none"
+       stroke="currentColor" stroke-width="1.8"
+       stroke-linecap="round" stroke-linejoin="round"
+       viewBox="0 0 24 24">
+    <path d="M7 3h7l5 5v13H7z"></path>
+    <path d="M14 3v6h5"></path>
+    <path d="M10 13h6M10 17h6"></path>
+  </svg>
+  Paper
+</a>
 <a class="action primary" href="https://github.com/lipzh5/VV-OPD" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 .8A11.2 11.2 0 0 0 8.46 22.6c.56.1.77-.24.77-.54v-2.08c-3.13.68-3.79-1.32-3.79-1.32-.51-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 .1.8.68 3.27.3.1-.73.39-1.23.71-1.52-2.5-.28-5.13-1.24-5.13-5.56 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15A10.7 10.7 0 0 1 12 6.2c.95 0 1.9.13 2.79.37 2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.33-2.64 5.27-5.15 5.55.4.35.76 1.02.76 2.07v3.02c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"></path></svg>
             Code
           </a>
 <a class="action" href="https://huggingface.co/datasets/Peizhen/VV-OPD-Geo3K" target="_blank" rel="noopener noreferrer">Dataset</a>
-<span class="action disabled" title="arXiv link will be added">arXiv <span class="soon">SOON</span></span>
+<a class="action"
+   href="https://arxiv.org/abs/2611.35321"
+   target="_blank"
+   rel="noopener noreferrer">
+  arXiv
+</a>
 <a class="action" href="#citation">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M9 3H5a2 2 0 0 0-2 2v15a1 1 0 0 0 1.6.8L8 18h11a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-4"></path><path d="M8 8h8M8 12h6"></path></svg>
             BibTeX
@@ -501,15 +515,14 @@
 <div class="section-side"><span class="section-num">05 /</span><div class="eyebrow">Reference</div></div>
 <div>
 <h2>Citation</h2>
-<p class="section-lead">Use the following draft BibTeX entry for now; replace the identifier and publication details once available.</p>
+<p class="section-lead">If you find VV-OPD useful in your research, please cite our work.</p>
 <div class="citation-wrap">
-<div class="citation-top"><span>BIBTEX · DRAFT PLACEHOLDER</span><button aria-label="Copy BibTeX" id="copyBib" type="button">Copy BibTeX</button></div>
-<pre id="bibtex">@misc{li2026vvopd,
-  title  = {Verifying Visual Claims Step by Step for On-Policy Distillation},
-  author = {Li, Peizhen and Cao, Zehong and Li, Yugu and
-            Qiao, Jianglin and Hu, Siyi and Wu, Xiao-Ming and Zhang, Yang},
-  year   = {2026},
-  note   = {Preprint — update publication details when available}
+<div class="citation-top"><span>BIBTEX</span><button aria-label="Copy BibTeX" id="copyBib" type="button">Copy BibTeX</button></div>
+<pre id="bibtex">@article{li2026verifying,
+  title={Verifying Visual Claims Step by Step for On-Policy Distillation},
+  author={Li, Peizhen and Cao, Zehong and Li, Yugu and Qiao, Jianglin and Hu, Siyi and Wu, Xiao-Ming and Zhang, Yang},
+  journal={arXiv preprint arXiv:2611.35321},
+  year={2026}
 }</pre>
 </div>
 
