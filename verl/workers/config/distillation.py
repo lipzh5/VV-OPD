@@ -245,7 +245,7 @@ class DistillationConfig(BaseConfig):
     ```bash
     distillation.teacher_models.teacher_model.key=openai/gsm8k
     distillation.teacher_models.teacher_model.model_path=Qwen/Qwen3-4B
-    +distillation.teacher_models.teacher_model2.key=hiyouga/geometry3k
+    +distillation.teacher_models.teacher_model2.key=vvopd-geo3k
     +distillation.teacher_models.teacher_model2.model_path=Qwen/Qwen3-VL-4B-Instruct
     ```
     Instead, give the first teacher a different name:
@@ -253,7 +253,7 @@ class DistillationConfig(BaseConfig):
     ```bash
     +distillation.teacher_models.teacher_model1.key=openai/gsm8k
     +distillation.teacher_models.teacher_model1.model_path=Qwen/Qwen3-4B
-    +distillation.teacher_models.teacher_model2.key=hiyouga/geometry3k
+    +distillation.teacher_models.teacher_model2.key=vvopd-geo3k
     +distillation.teacher_models.teacher_model2.model_path=Qwen/Qwen3-VL-4B-Instruct
     ```
     """
